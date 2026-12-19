@@ -46,6 +46,9 @@ export interface FeaturedProject {
   };
 }
 
+const projectImage = (filename: string) =>
+  `${import.meta.env.BASE_URL}assets/projects/${filename}`;
+
 export const FEATURED_PROJECTS: FeaturedProject[] = [
   {
     id: 'braj-vrindaan',
@@ -57,7 +60,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     developer: 'Vrindaan Infrastructure',
     priceHeadline: '₹75.40 Lakh*',
     priceSubline: 'Starting 145 sq yd · ₹52,000 / sq yd pre-launch',
-    image: '/assets/projects/braj-vrindaan.jpg',
+    image: projectImage('braj-vrindaan.jpg'),
     imageAlt: 'Braj Vrindaan 333-acre plotted township master layout illustration on Raal Road, Vrindavan',
     shortDescription:
       'Plotted township spanning 333 acres on Raal Road, Vrindavan, offered at pre-launch rates with wide boulevard access.',
@@ -115,7 +118,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     developer: 'Shri Ram Advisory Curated',
     priceHeadline: '₹2.75 Cr*',
     priceSubline: '240 sq yd villa · 600 sq yd on request',
-    image: '/assets/projects/bhimtal-villas.jpg',
+    image: projectImage('bhimtal-villas.jpg'),
     imageAlt: 'Bhimtal Villas stone and timber luxury hill residences near Bhimtal lake',
     shortDescription:
       'Thirty-three north-facing stone and timber duplex villas situated 1.5 km above Bhimtal lake with private gardens.',
@@ -166,7 +169,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     developer: 'Amrala Industrial Layout',
     priceHeadline: 'From ₹20,000',
     priceSubline: 'Per sq yd indicative · Commercial ₹30,000 / sq yd',
-    image: '/assets/projects/amrala-msme.jpg',
+    image: projectImage('amrala-msme.jpg'),
     imageAlt: 'MSME Industrial Park Amrala modern solar-roofed industrial facility and green boulevard',
     shortDescription:
       'Master-planned industrial and commercial plotted park on Bhojpur–Pilkhuwa Road with 100 ft frontage and wide internal roads.',
@@ -222,7 +225,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     developer: 'Belvoir Realty',
     priceHeadline: '₹38,500',
     priceSubline: 'Basic sale price per sq yd · GST & charges extra',
-    image: '/assets/projects/corbett-county.jpg',
+    image: projectImage('corbett-county.jpg'),
     imageAlt: 'Corbett County gated resort-style estate entrance in Ramnagar near Jim Corbett National Park',
     shortDescription:
       'RERA-registered 18-acre gated estate of fully furnished resort villas with 50+ amenities near Jim Corbett National Park.',
@@ -288,7 +291,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     developer: 'Shri Ram Advisory Curated',
     priceHeadline: '₹91.00 Lakh*',
     priceSubline: 'Starting price · Full price list on request',
-    image: '/assets/projects/velora-residences.jpg',
+    image: projectImage('velora-residences.jpg'),
     imageAlt: 'Velora Residences luxury mid-rise residential balconies and palm-lined arrival court in Noida Extension',
     shortDescription:
       'Premium residential living in Noida Extension with end-to-end support from free weekend site visits to registry.',
@@ -334,7 +337,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     developer: 'Shri Ram Advisory Curated',
     priceHeadline: '₹72.00 Lakh*',
     priceSubline: '400 sq yd plot · ₹18,000 / sq yd flat rate',
-    image: '/assets/projects/vistara-forest-farms.jpg',
+    image: projectImage('vistara-forest-farms.jpg'),
     imageAlt: 'Vistara Forest Farms gated green farmhouse land plots at the edge of Doon Valley, Dehradun',
     shortDescription:
       'Gated 40.38-bigha farmhouse plot enclave at the forest edge of Doon Valley, just 2 km from the Delhi–Dehradun Expressway.',
@@ -397,7 +400,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     developer: 'Shri Ram Advisory Curated',
     priceHeadline: '₹80.64 Lakh*',
     priceSubline: '1,008 sq yd plot · ₹8,000 / sq yd base rate',
-    image: '/assets/projects/veda-farms.jpg',
+    image: projectImage('veda-farms.jpg'),
     imageAlt: 'Veda Farms landscaped bamboo pavilion and green farmland garden in TechZone, Greater Noida',
     shortDescription:
       'Serene farmland plots along the Yamuna Expressway corridor in TechZone with 35 ft internal roads and lush organic landscaping.',
@@ -448,7 +451,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     developer: 'Shri Ram Advisory Curated',
     priceHeadline: '₹75.60 Lakh*',
     priceSubline: 'Min. 1 Bigha · ₹7,500 / sq yd rate',
-    image: '/assets/projects/virasat-forest-farms.jpg',
+    image: projectImage('virasat-forest-farms.jpg'),
     imageAlt: 'Virasat Forest Farms walled green farmhouse community and wide roads in TechZone, Greater Noida',
     shortDescription:
       '100-acre gated farmland community in TechZone offering minimum 1-bigha plots with registry and mutation ready.',
@@ -491,7 +494,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     developer: 'Shri Ram Advisory Curated',
     priceHeadline: '₹15.00 Lakh*',
     priceSubline: '150 sq yd plot · ₹10,000 / sq yd',
-    image: '/assets/projects/velotech-city.jpg',
+    image: projectImage('velotech-city.jpg'),
     imageAlt: 'Velotech City plotted township entrance boulevard and central park near Dholera SIR',
     shortDescription:
       'Accessible 33-bigha plotted township at Adhelai near Dholera Smart City with 150 sq yd plots starting at ₹15.00 Lakh*.',
@@ -541,7 +544,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     developer: 'Shri Ram Advisory Curated',
     priceHeadline: '₹99.99 Lakh*',
     priceSubline: 'Min. 250 sq yd · ₹39,999 / sq yd',
-    image: '/assets/projects/vayora-valley.jpg',
+    image: projectImage('vayora-valley.jpg'),
     imageAlt: 'Vayora Valley lush green hills and river valley view in Dhaulas, Dehradun',
     shortDescription:
       'Scenic 65.49-bigha valley-view plotted estate near Le Méridien Dehradun with minimum 250 sq yd plots overlooking the river.',
@@ -583,7 +586,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     developer: 'Shri Ram Advisory Curated',
     priceHeadline: '₹35.00 Lakh*',
     priceSubline: '100 sq yd plot · ₹35,000 / sq yd',
-    image: '/assets/projects/vista-homes.jpg',
+    image: projectImage('vista-homes.jpg'),
     imageAlt: 'Vista Homes gated residential plot enclave with entrance commercial shops near Jewar Airport',
     shortDescription:
       'Gated 84-plot residential enclave near Noida International Airport with 16 entrance commercial shops and a 35 ft main spine.',

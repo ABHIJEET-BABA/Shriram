@@ -1,12 +1,21 @@
+import heroResidenceImg from '../assets/images/hero_modern_residence_1797529512170.jpg';
+import aerialEnclaveImg from '../assets/images/aerial_villa_enclave_1797529511812.jpg';
+import interiorLivingImg from '../assets/images/interior_luxury_living_1797529512061.jpg';
+import commercialTowerImg from '../assets/images/noida_commercial_tower_1797529511015.jpg';
+import consultationPortraitImg from '../assets/images/client_consultation_portrait_1797529513398.jpg';
+import familyEveningImg from '../assets/images/warm_family_home_evening_1797529514851.jpg';
+
+const BASE = import.meta.env.BASE_URL;
+
 export const IMAGES = {
-  heroResidence: '/src/assets/images/hero_modern_residence_1797529512170.jpg',
-  aerialSunsetFarmhouse: '/assets/aistudio/07fe8385916342ae6dd35a8c6b3f23fc_431ba1c9.jpg',
-  aerialResidentialArea: '/assets/aistudio/aerial-view-residential-area_0fd36cb0.jpg',
-  aerialEnclave: '/src/assets/images/aerial_villa_enclave_1797529511812.jpg',
-  interiorLiving: '/src/assets/images/interior_luxury_living_1797529512061.jpg',
-  commercialTower: '/src/assets/images/noida_commercial_tower_1797529511015.jpg',
-  consultationPortrait: '/src/assets/images/client_consultation_portrait_1797529513398.jpg',
-  familyEvening: '/src/assets/images/warm_family_home_evening_1797529514851.jpg',
+  heroResidence: heroResidenceImg,
+  aerialSunsetFarmhouse: `${BASE}assets/hero/aerial-sunset-farmhouse.jpg`,
+  aerialResidentialArea: `${BASE}assets/hero/aerial-residential-area.jpg`,
+  aerialEnclave: aerialEnclaveImg,
+  interiorLiving: interiorLivingImg,
+  commercialTower: commercialTowerImg,
+  consultationPortrait: consultationPortraitImg,
+  familyEvening: familyEveningImg,
 } as const;
 
 export interface EstateShowcaseItem {
