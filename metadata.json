@@ -1,0 +1,6 @@
+{
+  "name": "Chhabra Properties",
+  "description": "Luxury apartments, villas, commercial spaces, and high-ROI investment opportunities across Noida, Greater Noida, and Yamuna Expressway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
